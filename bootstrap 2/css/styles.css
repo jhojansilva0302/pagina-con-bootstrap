@@ -1,0 +1,236 @@
+/* === Colores estilo Red Bull === */
+:root {
+  --redbull-blue: #ff0000;   /* Azul principal */
+  --redbull-yellow: #fa0101bb; /* Amarillo brillante */
+  --redbull-red: #b81414;    /* Rojo de acento */
+}
+
+/* --- Estilo general --- */
+body {
+  font-family: Poppins, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Navbar estilo Red Bull --- */
+.bg-redbull {
+  background-color: var(--redbull-blue) !important;
+}
+
+.navbar-brand {
+  color: var(--redbull-yellow) !important;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: rgb(255, 0, 0) !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--redbull-yellow) !important;
+}
+
+/* --- Header (hero) --- */
+.hero {
+  background: url('https://wallpaperaccess.com/full/7900380.png') center/cover no-repeat;
+  min-height: 400px;
+  color: rgba(233, 59, 6, 0);
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  color: var(--redbull-yellow);
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.hero p {
+  color: #6b2121;
+}
+
+/* --- Botón del hero --- */
+.btn-light {
+  background-color: var(--redbull-yellow);
+  border: none;
+  color: #ff9102;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-light:hover {
+  background-color: var(--redbull-red);
+  color: #b12d2d;
+}
+
+
+
+ /* === ESTILO  === */
+    body {
+      background: radial-gradient(circle at top, #120000 0%, #1a0000 60%, #080000 100%);
+      color: #aa1717;
+      font-family: "Poppins", sans-serif;
+      animation: bgPulse 10s ease-in-out infinite alternate;
+    }
+
+    @keyframes bgPulse {
+      0% { background: radial-gradient(circle at top, #120000, #1a0000 60%, #080000); }
+      100% { background: radial-gradient(circle at top, #1a0000, #300000 60%, #100000); }
+    }
+
+    .navbar {
+      background: linear-gradient(90deg, #1a0000, #2b0a0a);
+      border-bottom: 1px solid #ff0000;
+      box-shadow: 0 0 20px #ff330060;
+    }
+
+    .navbar-brand, .nav-link {
+      color: #ff4d00 !important;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #ff6600 !important;
+      text-shadow: 0 0 10px #ff6600; 
+    }
+
+    /* Banner */
+    .banner {
+      background: linear-gradient(135deg, #1a0000, #330000);
+      color: #860e0e;
+      text-align: center;
+      padding: 90px 20px;
+      box-shadow: 0 0 30px #ff330044;
+    }
+
+    .banner h1 {
+      font-size: 3rem;
+      color: #ff3300;
+      text-shadow: 0 0 15px #ff660088;
+      animation: glowPulse 3s ease-in-out infinite;
+    }
+
+    @keyframes glowPulse {
+      0%, 100% { text-shadow: 0 0 10px #ff660044; }
+      50% { text-shadow: 0 0 20px #ff9933aa; }
+    }
+
+    /* Sección contacto */
+    .contact-section {
+      padding: 80px 0;
+    }
+
+    .contact-card {
+      background: linear-gradient(145deg, #200000, #300000);
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 0 25px #ff330044;
+      color: #d11f1f;
+      transition: 0.3s;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px #ff6600aa;
+    }
+
+    .contact-card h2 {
+      color: #ff3300;
+      text-shadow: 0 0 15px #ff660088;
+      margin-bottom: 30px;
+    }
+
+    .contact-info i {
+      color: #ff6600;
+      font-size: 1.5rem;
+      margin-right: 10px;
+    }
+
+    .contact-info p {
+      font-size: 1.1rem;
+    }
+
+    iframe {
+      border-radius: 10px;
+      box-shadow: 0 0 20px #ff330044;
+      width: 100%;
+      height: 350px;
+    }
+
+    /* Formulario */
+    .form-control {
+      background-color: #0d0000;
+      border: 1px solid #ff3300;
+      color: #751a1a;
+      border-radius: 8px;
+    }
+
+    .form-control:focus {
+      border-color: #ff6600;
+      box-shadow: 0 0 10px #ff660066;
+    }
+
+    .btn-neon {
+      display: block;
+      width: 100%;
+      background: linear-gradient(90deg, #ff3300, #ff6600);
+      color: rgb(134, 27, 27);
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      padding: 12px;
+      margin-top: 20px;
+      box-shadow: 0 0 15px #ff330066;
+      transition: all 0.3s ease;
+    }
+
+    .btn-neon:hover {
+      box-shadow: 0 0 25px #ff6600aa;
+      transform: scale(1.03);
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #100000, #220000);
+      border-top: 1px solid #ff0000;
+      box-shadow: 0 -2px 25px #ff000066;
+      padding: 40px 0;
+    }
+
+    footer a {
+      color: #ff6600 !important;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    footer a:hover {
+      color: #ffaa33 !important;
+      text-shadow: 0 0 10px #ffaa33;
+    }
+
+    footer i.bi {
+      text-shadow: 0 0 8px #ff3300aa;
+      margin-right: 8px;
+    }
+  
+    /* Cards y contenedores */
+    .card {
+      background: linear-gradient(145deg, #200000, #300000);
+      color: #f2eaea;
+      box-shadow: 0 0 20px #ff330044;
+      border-radius: 10px;
+      border: none;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px #ff4500aa;
+    }
+
+    .container,
+    .carousel-inner {
+      color: #f2eaea;
+    }
